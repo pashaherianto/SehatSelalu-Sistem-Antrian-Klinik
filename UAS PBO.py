@@ -503,18 +503,34 @@ class AplikasiKlinik:
             height=210
         )
 
-        self.label_stat = ttk.Label(
+        # Statistik bagian kiri
+        self.label_stat_kiri = ttk.Label(
             frame_stat,
             text="",
             font=("Segoe UI", 11),
             justify="left",
-            anchor="nw",
-            wraplength=1020
+            anchor="nw"
         )
-        self.label_stat.pack(
-            fill="both",
-            expand=True,
-            anchor="w"
+        self.label_stat_kiri.place(
+            x=15,
+            y=15,
+            width=480,
+            height=150
+        )
+
+        # Statistik bagian kanan
+        self.label_stat_kanan = ttk.Label(
+            frame_stat,
+            text="",
+            font=("Segoe UI", 11),
+            justify="left",
+            anchor="nw"
+        )
+        self.label_stat_kanan.place(
+            x=530,
+            y=15,
+            width=480,
+            height=150
         )
 
         # Memperbarui tampilan awal ketika aplikasi dijalankan.
@@ -651,17 +667,21 @@ class AplikasiKlinik:
         sisa = len(self.klinik.get_antrian())
 
         # Menyusun informasi statistik untuk ditampilkan.
-        teks = (
+        teks_kiri = (
             f"Pasien sudah dilayani : {len(self.klinik.get_riwayat())}\n"
             f"• Umum     : {umum} orang\n"
             f"• BPJS     : {bpjs} orang\n"
-            f"• Darurat  : {darurat} orang\n\n"
-            f"Sisa antrian sekarang : {sisa} orang\n"
+            f"• Darurat  : {darurat} orang"
+        )
+
+        teks_kanan = (
+            f"Sisa antrian sekarang : {sisa} orang\n\n"
             f"Total Pendapatan      : Rp {total:,}"
         )
 
-        # Menampilkan statistik terbaru pada bagian bawah aplikasi.
-        self.label_stat.config(text=teks)
+        # Memperbarui tampilan statistik
+        self.label_stat_kiri.config(text=teks_kiri)
+        self.label_stat_kanan.config(text=teks_kanan)
 
 
 # ============================================================
