@@ -10,14 +10,12 @@ Project ini dikembangkan dengan menerapkan konsep Object-Oriented Programming (O
 
 ## Fitur Aplikasi
 
-- **Pendaftaran Pasien:** Memasukkan nama, umur, keluhan, dan jenis pasien.
-- **ID Pasien Otomatis:** Setiap pasien mendapatkan ID secara otomatis, seperti P001, P002, dan seterusnya.
-- **Prioritas Antrian:** Mengatur urutan pasien berdasarkan jenis pelayanan.
-- **Pemanggilan Pasien:** Memanggil pasien berdasarkan urutan prioritas.
-- **Riwayat Pasien:** Menampilkan daftar pasien yang sudah dipanggil.
-- **Statistik Klinik:** Menampilkan jumlah pasien yang sudah dilayani berdasarkan jenis pasien.
-- **Informasi Antrian:** Menampilkan jumlah pasien yang masih menunggu.
-- **Total Pendapatan:** Menghitung total pendapatan berdasarkan pasien yang sudah dilayani.
+- **Pendaftaran Pasien:** Fitur pendaftaran pasien digunakan untuk memasukkan data pasien baru berupa nama, umur, keluhan, dan jenis pasien. Sistem melakukan validasi terhadap data yang dimasukkan sebelum pasien berhasil didaftarkan.
+- **Pembuatan Nomor Pasien Otomatis:** Fitur ini digunakan untuk menghasilkan nomor ID pasien secara otomatis dan berurutan, seperti P001, P002, P003, dan seterusnya. Setiap pasien yang didaftarkan akan mendapatkan nomor ID yang berbeda.
+- **Pengelolaan Prioritas Antrean:** Fitur ini digunakan untuk mengatur urutan antrean berdasarkan tingkat prioritas pasien. Pasien Darurat memiliki prioritas tertinggi, diikuti Pasien BPJS, kemudian Pasien Umum.
+- **Perhitungan Biaya Pelayanan:** Fitur ini digunakan untuk menghitung biaya pelayanan berdasarkan jenis pasien. Pasien Umum dikenakan biaya Rp150.000, Pasien BPJS sebesar Rp0, dan Pasien Darurat sebesar Rp500.000.
+- **Pencatatan Riwayat Pasien:** Fitur ini digunakan untuk menyimpan dan menampilkan data pasien yang telah diproses. Informasi yang tercatat meliputi nomor pasien, nama, jenis pasien, dan biaya pelayanan. 
+- **Statistik Klinik:** Fitur ini digunakam untuk menampilkan ringkasan data pelayanan klinik secara otomatis dan real-time. Informasi yang ditampilkan meliputi jumlah pasien yang telah dilayani berdasarkan kategori (Umum, BPJS, dan Darurat), sisa antrean saat ini, serta total pendapatan klinik.
 
 ## Jenis Pasien dan Prioritas
 
