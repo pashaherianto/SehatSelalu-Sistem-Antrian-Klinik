@@ -70,7 +70,7 @@ Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:
 **1. Clone Repository**
 
 ```bash
-git clone https://github.com/USERNAME/SehatSelalu-Sistem-Antrian-Klinik.git
+git clone https://github.com/pashaherianto/SehatSelalu-Sistem-Antrian-Klinik.git
 ```
 
 **2. Masuk ke Folder Project**
